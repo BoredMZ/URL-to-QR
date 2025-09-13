@@ -2,6 +2,7 @@ from flask import Flask, render_template, request
 import qrcode
 import io
 import base64
+import os
 
 app = Flask(__name__)
 
